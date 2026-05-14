@@ -1,0 +1,74 @@
+{
+  "generatedAt": "2026-05-14T19:27:51.549Z",
+  "mode": "p2s-proof-bound-public-anchor-demo",
+  "broadcastReady": false,
+  "sourceProofArtifact": "test-suite/generated/proof-bound-anchor-spend-generated.json",
+  "p2sModel": {
+    "redeemBytecodeBytes": 545,
+    "redeemBytecodeSha256Hex": "18a9f424e71ffc989c57a727fa3b14221fbd23edc403dcbc48f800b8ad696d04",
+    "p2sLockingBytecodeBytes": 35,
+    "p2sLockingBytecodeHex": "aa2018a9f424e71ffc989c57a727fa3b14221fbd23edc403dcbc48f800b8ad696d0487",
+    "note": "This is a public P2S-style script-hash commitment model. It is not a live locking script from the private prototype."
+  },
+  "spendTxFixture": {
+    "bytes": 1961,
+    "txidIfSerializedHex": "0ce4fa0d25a5fdff4476d663d849b6c4dc58b0ac16b173e5dc238f558969006a",
+    "hexPath": "examples/p2s-proof-bound-spend-fixture.hex",
+    "broadcastReady": false,
+    "reasonNotBroadcastReady": "Spends a dummy prevout and uses a placeholder output. Demonstrates P2S-style proof inclusion only."
+  },
+  "unlockingBytecode": {
+    "bytes": 1898,
+    "stackItems": [
+      {
+        "name": "redeem_bytecode",
+        "bytes": 545,
+        "sha256Hex": "18a9f424e71ffc989c57a727fa3b14221fbd23edc403dcbc48f800b8ad696d04",
+        "pushOpcode": "OP_PUSHDATA2"
+      },
+      {
+        "name": "anchor_preimage",
+        "bytes": 88,
+        "sha256Hex": "cec23b8971b1518d7bcc29589d7c7ad4dcd1329381895afe7dbd93fcabbe38d3",
+        "pushOpcode": "OP_PUSHDATA1"
+      },
+      {
+        "name": "statement_control",
+        "bytes": 32,
+        "sha256Hex": "756cd8dff1b3628d466bfe695d9b121dc42c342eb789bfd1dab3cd2fedcf2eec",
+        "pushOpcode": "direct-push"
+      },
+      {
+        "name": "proof_chunk_0",
+        "bytes": 406,
+        "sha256Hex": "978b0ca9d471e5d318748e4757754f1e4d39305ec743eb554f4edd6cf59a2fa2",
+        "pushOpcode": "OP_PUSHDATA2"
+      },
+      {
+        "name": "proof_chunk_1",
+        "bytes": 406,
+        "sha256Hex": "fc97d53514a5f2e4394f6f6600fd4aca30483e037d67a5febecd4bd2bde67ae6",
+        "pushOpcode": "OP_PUSHDATA2"
+      },
+      {
+        "name": "proof_chunk_2",
+        "bytes": 406,
+        "sha256Hex": "0b97da0e9f1b0b04e2a3d17c18876bcb51f550a93a2e661f427ccfdaa724f1c7",
+        "pushOpcode": "OP_PUSHDATA2"
+      }
+    ]
+  },
+  "bindingModel": {
+    "anchorDigestHex": "7d4c906332123293a91afbc1658a53889a43016f4e8bea5718a1df7860f93838",
+    "statementControlHex": "b6f848c6d6e537f91217ba548c623466b2684ebf0f55465009b21b0f8f395387",
+    "proofDigestHex": "407ae1b78c73790298739c6dd6277ba0bfc61bbd0fb9d7ed89d0f8e13c970a0d"
+  },
+  "nonClaims": [
+    "This is a public P2S-style simulator only.",
+    "This is not a live Chipnet transaction.",
+    "This is not signed transaction hex for spendable funds.",
+    "This is not the private prototype verifier.",
+    "This is not a final ZKP proof.",
+    "This is not a PQ-STARK proof-size measurement."
+  ]
+}

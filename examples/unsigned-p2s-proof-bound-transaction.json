@@ -1,0 +1,189 @@
+{
+  "generatedAt": "2026-05-14T19:27:51.695Z",
+  "mode": "unsigned-p2s-proof-bound-bch-transaction-json",
+  "broadcastReady": false,
+  "signed": false,
+  "txidIfSerializedHex": "9d8941393214cf1fe684b557400c4a5b847cda8681488a46317d235cbede3374",
+  "bytes": 2061,
+  "hexPath": "examples/unsigned-p2s-proof-bound-transaction.hex",
+  "transaction": {
+    "version": 2,
+    "inputs": [
+      {
+        "index": 0,
+        "prevout": {
+          "txidHex": "5555555555555555555555555555555555555555555555555555555555555555",
+          "vout": 0,
+          "note": "dummy prevout in this public fixture"
+        },
+        "unlockingBytecode": {
+          "bytes": 1998,
+          "hexPath": "examples/unsigned-p2s-proof-bound-transaction.hex",
+          "stackItems": [
+            {
+              "index": 0,
+              "kind": "push",
+              "pushOpcode": "direct-push",
+              "opcodeOffset": 0,
+              "bytes": 65,
+              "sha256Hex": "2785cb7cf220ecaa821ad4b4671f2382de6f4eb86c5a7d208e898ef2f6311fad",
+              "hexPreview": {
+                "prefix": "51515151515151515151515151515151",
+                "suffix": "51515151515151515151515151515151"
+              },
+              "name": "signature_placeholder",
+              "role": "to-be-signed",
+              "signed": false,
+              "note": "Placeholder only. Replace with a real signature produced outside this public demo."
+            },
+            {
+              "index": 1,
+              "kind": "push",
+              "pushOpcode": "direct-push",
+              "opcodeOffset": 66,
+              "bytes": 33,
+              "sha256Hex": "1630fc51cdf640ade484e9a22091db2878f022de1be8be88ee840151f883f8be",
+              "hexPreview": {
+                "prefix": "02777777777777777777777777777777",
+                "suffix": "77777777777777777777777777777777"
+              },
+              "name": "public_key_placeholder",
+              "role": "public-key-placeholder",
+              "signed": false,
+              "note": "Placeholder only. This is not a real spend key."
+            },
+            {
+              "index": 2,
+              "kind": "push",
+              "pushOpcode": "OP_PUSHDATA2",
+              "opcodeOffset": 100,
+              "bytes": 545,
+              "sha256Hex": "18a9f424e71ffc989c57a727fa3b14221fbd23edc403dcbc48f800b8ad696d04",
+              "hexPreview": {
+                "prefix": "7b226b696e64223a2270726f6f662d62",
+                "suffix": "4820564d2062797465636f64652e227d"
+              },
+              "name": "redeem_bytecode",
+              "role": "p2s-redeem-bytecode"
+            },
+            {
+              "index": 3,
+              "kind": "push",
+              "pushOpcode": "OP_PUSHDATA1",
+              "opcodeOffset": 648,
+              "bytes": 88,
+              "sha256Hex": "cec23b8971b1518d7bcc29589d7c7ad4dcd1329381895afe7dbd93fcabbe38d3",
+              "hexPreview": {
+                "prefix": "11111111111111111111111111111111",
+                "suffix": "662d626f756e642d64656d6f40e20100"
+              },
+              "name": "anchor_preimage",
+              "role": "public-anchor"
+            },
+            {
+              "index": 4,
+              "kind": "push",
+              "pushOpcode": "direct-push",
+              "opcodeOffset": 738,
+              "bytes": 32,
+              "sha256Hex": "756cd8dff1b3628d466bfe695d9b121dc42c342eb789bfd1dab3cd2fedcf2eec",
+              "hexPreview": {
+                "prefix": "b6f848c6d6e537f91217ba548c623466",
+                "suffix": "b2684ebf0f55465009b21b0f8f395387"
+              },
+              "name": "statement_control",
+              "role": "proof-binding-statement"
+            },
+            {
+              "index": 5,
+              "kind": "push",
+              "pushOpcode": "OP_PUSHDATA2",
+              "opcodeOffset": 771,
+              "bytes": 406,
+              "sha256Hex": "978b0ca9d471e5d318748e4757754f1e4d39305ec743eb554f4edd6cf59a2fa2",
+              "hexPreview": {
+                "prefix": "27bd718e26dbd40a01dd2ecd8e1bd1ab",
+                "suffix": "8a07f2e3757c03a95d819f86e6009cf9"
+              },
+              "name": "proof_chunk_0",
+              "role": "proof-carrier"
+            },
+            {
+              "index": 6,
+              "kind": "push",
+              "pushOpcode": "OP_PUSHDATA2",
+              "opcodeOffset": 1180,
+              "bytes": 406,
+              "sha256Hex": "fc97d53514a5f2e4394f6f6600fd4aca30483e037d67a5febecd4bd2bde67ae6",
+              "hexPreview": {
+                "prefix": "a5cb5a0bea62f3365083e0220fe23cca",
+                "suffix": "0fa4ae52b2631e62bc496b41e489c916"
+              },
+              "name": "proof_chunk_1",
+              "role": "proof-carrier"
+            },
+            {
+              "index": 7,
+              "kind": "push",
+              "pushOpcode": "OP_PUSHDATA2",
+              "opcodeOffset": 1589,
+              "bytes": 406,
+              "sha256Hex": "0b97da0e9f1b0b04e2a3d17c18876bcb51f550a93a2e661f427ccfdaa724f1c7",
+              "hexPreview": {
+                "prefix": "a0ee2e2772383ed05a83ae49bc9c2c4e",
+                "suffix": "354d455109dd030a562858ba0395aca1"
+              },
+              "name": "proof_chunk_2",
+              "role": "proof-carrier"
+            }
+          ]
+        },
+        "sequence": 4294967295
+      }
+    ],
+    "outputs": [
+      {
+        "index": 0,
+        "valueSats": "1000",
+        "lockingBytecode": {
+          "bytes": 1,
+          "hex": "51",
+          "note": "placeholder OP_TRUE output"
+        }
+      }
+    ],
+    "locktime": 0
+  },
+  "p2sProofBoundPlan": {
+    "redeemBytecodeSha256Hex": "18a9f424e71ffc989c57a727fa3b14221fbd23edc403dcbc48f800b8ad696d04",
+    "redeemBytecodeBytes": 545,
+    "p2sLockingBytecodeBytes": 35,
+    "unsignedUnlockingBytecodeBytes": 1998,
+    "proofCarrierBytes": 1218,
+    "transactionBytesWithPlaceholders": 2061
+  },
+  "signingStatus": {
+    "privateKeyIncluded": false,
+    "signatureIncluded": false,
+    "signaturePlaceholderBytes": 65,
+    "publicKeyPlaceholderBytes": 33,
+    "requiredSigner": "owner/spender private key",
+    "stepsToMakeReal": [
+      "replace dummy prevout with a real UTXO locked by the P2S proof-bound covenant",
+      "replace placeholder public key with the signer public key expected by the redeem bytecode",
+      "compute the actual BCH signature preimage for input 0",
+      "sign externally with the private key",
+      "replace signature_placeholder with the real signature plus sighash byte",
+      "review fee/output policy before broadcast"
+    ]
+  },
+  "nonClaims": [
+    "This JSON describes an unsigned fixture transaction.",
+    "This is not a signed transaction.",
+    "This is not broadcast-ready.",
+    "This does not include a private key.",
+    "This does not include a real signature.",
+    "This does not publish a live Chipnet transaction.",
+    "This does not disclose the private prototype method."
+  ]
+}

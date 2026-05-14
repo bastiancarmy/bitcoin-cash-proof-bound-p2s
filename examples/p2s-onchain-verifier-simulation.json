@@ -1,0 +1,75 @@
+{
+  "generatedAt": "2026-05-14T19:27:51.597Z",
+  "mode": "p2s-stub-onchain-verifier-simulation",
+  "simulatedVmResult": "accept",
+  "allChecksPass": true,
+  "verifierBoundary": {
+    "modelsP2SHashCommitment": true,
+    "modelsPublicAnchorProofBinding": true,
+    "executesRealBchVm": false,
+    "verifiesRealZkp": false,
+    "disclosesPrivateMethod": false
+  },
+  "p2s": {
+    "redeemBytecodeBytes": 545,
+    "redeemBytecodeSha256Hex": "18a9f424e71ffc989c57a727fa3b14221fbd23edc403dcbc48f800b8ad696d04",
+    "p2sLockingBytecodeBytes": 35
+  },
+  "checks": [
+    {
+      "check": "p2s_redeem_bytecode_hash_matches_lock",
+      "passes": true,
+      "expectedHex": "18a9f424e71ffc989c57a727fa3b14221fbd23edc403dcbc48f800b8ad696d04",
+      "observedHex": "18a9f424e71ffc989c57a727fa3b14221fbd23edc403dcbc48f800b8ad696d04"
+    },
+    {
+      "check": "anchor_preimage_size",
+      "passes": true,
+      "expectedBytes": 88,
+      "observedBytes": 88
+    },
+    {
+      "check": "statement_control_size",
+      "passes": true,
+      "expectedBytes": 32,
+      "observedBytes": 32
+    },
+    {
+      "check": "proof_chunk_0_size",
+      "passes": true,
+      "expectedBytes": 406,
+      "observedBytes": 406
+    },
+    {
+      "check": "proof_chunk_1_size",
+      "passes": true,
+      "expectedBytes": 406,
+      "observedBytes": 406
+    },
+    {
+      "check": "proof_chunk_2_size",
+      "passes": true,
+      "expectedBytes": 406,
+      "observedBytes": 406
+    },
+    {
+      "check": "statement_control_anchor_binding",
+      "passes": true,
+      "expectedHex": "b6f848c6d6e537f91217ba548c623466b2684ebf0f55465009b21b0f8f395387",
+      "observedHex": "b6f848c6d6e537f91217ba548c623466b2684ebf0f55465009b21b0f8f395387"
+    },
+    {
+      "check": "proof_digest_binding",
+      "passes": true,
+      "expectedHex": "407ae1b78c73790298739c6dd6277ba0bfc61bbd0fb9d7ed89d0f8e13c970a0d",
+      "observedHex": "407ae1b78c73790298739c6dd6277ba0bfc61bbd0fb9d7ed89d0f8e13c970a0d"
+    }
+  ],
+  "nonClaims": [
+    "This is a P2S-style on-chain verifier simulation only.",
+    "This does not execute the BCH VM.",
+    "This is not the private prototype verifier method.",
+    "This is not a final ZKP proof.",
+    "This is not a live Chipnet transaction."
+  ]
+}

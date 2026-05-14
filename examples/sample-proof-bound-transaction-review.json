@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-05-14T17:12:51.528Z",
+  "generatedAt": "2026-05-14T19:27:51.501Z",
   "mode": "sample-proof-bound-transaction-fixture",
   "broadcastReady": false,
   "reasonNotBroadcastReady": "The transaction spends a dummy prevout and uses a placeholder output. It demonstrates serialization and proof inclusion only.",

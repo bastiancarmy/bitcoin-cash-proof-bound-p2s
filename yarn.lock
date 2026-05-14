@@ -5,8 +5,8 @@ __metadata:
   version: 8
   cacheKey: 10c0
 
-"proof-bound-public-anchor-demo@workspace:.":
+"bitcoin-cash-proof-bound-p2s@workspace:.":
   version: 0.0.0-use.local
-  resolution: "proof-bound-public-anchor-demo@workspace:."
+  resolution: "bitcoin-cash-proof-bound-p2s@workspace:."
   languageName: unknown
   linkType: soft

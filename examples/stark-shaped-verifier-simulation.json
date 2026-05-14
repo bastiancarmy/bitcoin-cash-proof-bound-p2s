@@ -1,0 +1,101 @@
+{
+  "generatedAt": "2026-05-14T19:27:51.794Z",
+  "mode": "stark-shaped-stub-verifier-simulation",
+  "artifact": "test-suite/generated/stark-shaped-proof-bound-anchor-spend-generated.json",
+  "allChecksPass": true,
+  "simulatedVmResult": "accept",
+  "implementsRealStark": false,
+  "verifiesRealStark": false,
+  "proofSystemBoundary": {
+    "familyShape": "STARK-like transcript shape",
+    "realAir": false,
+    "realTraceConstraints": false,
+    "realPolynomialCommitments": false,
+    "realFri": false,
+    "realFiatShamirSecurityAnalysis": false,
+    "realZeroKnowledge": false,
+    "realSoundnessClaim": false,
+    "note": "This is a STARK-shaped toy proof carrier. It demonstrates where STARK-family commitments, transcript challenges, query openings, and carrier bytes would be bound to public anchors."
+  },
+  "checks": [
+    {
+      "check": "artifact_declares_not_real_stark",
+      "passes": true,
+      "observed": false
+    },
+    {
+      "check": "anchor_preimage_size",
+      "passes": true,
+      "expectedBytes": 88,
+      "observedBytes": 88
+    },
+    {
+      "check": "statement_control_size",
+      "passes": true,
+      "expectedBytes": 32,
+      "observedBytes": 32
+    },
+    {
+      "check": "proof_chunk_0_size",
+      "passes": true,
+      "expectedBytes": 406,
+      "observedBytes": 406
+    },
+    {
+      "check": "proof_chunk_1_size",
+      "passes": true,
+      "expectedBytes": 406,
+      "observedBytes": 406
+    },
+    {
+      "check": "proof_chunk_2_size",
+      "passes": true,
+      "expectedBytes": 406,
+      "observedBytes": 406
+    },
+    {
+      "check": "statement_control_anchor_binding",
+      "passes": true,
+      "expectedHex": "311065df59182ddc76fd7e3e6f53ba881277a70780c6498dfa32bd1238fc9c30",
+      "observedHex": "311065df59182ddc76fd7e3e6f53ba881277a70780c6498dfa32bd1238fc9c30"
+    },
+    {
+      "check": "trace_commitment_shape",
+      "passes": true,
+      "expectedBytes": 32,
+      "observedBytes": 32
+    },
+    {
+      "check": "composition_commitment_shape",
+      "passes": true,
+      "expectedBytes": 32,
+      "observedBytes": 32
+    },
+    {
+      "check": "fri_root_shape",
+      "passes": true,
+      "expectedBytes": 32,
+      "observedBytes": 32
+    },
+    {
+      "check": "toy_transcript_challenge_binding",
+      "passes": true,
+      "expectedHex": "a0dcb033ded04b62129c2d26b4abc1018d9ef210b9c328d4006d3b7a552a17f2",
+      "observedHex": "a0dcb033ded04b62129c2d26b4abc1018d9ef210b9c328d4006d3b7a552a17f2"
+    },
+    {
+      "check": "stark_shaped_proof_digest_binding",
+      "passes": true,
+      "expectedHex": "9fa5d68d15a1ab099258f150a1e4192c1fc2670128636b15d745174167a86efe",
+      "observedHex": "9fa5d68d15a1ab099258f150a1e4192c1fc2670128636b15d745174167a86efe"
+    }
+  ],
+  "nonClaims": [
+    "This verifies a STARK-shaped toy transcript only.",
+    "This does not verify a real STARK proof.",
+    "This does not execute the BCH VM.",
+    "This does not claim ZKP soundness.",
+    "This does not claim zero-knowledge.",
+    "This does not disclose the private prototype method."
+  ]
+}

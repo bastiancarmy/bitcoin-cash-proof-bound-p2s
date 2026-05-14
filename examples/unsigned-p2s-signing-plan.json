@@ -1,0 +1,116 @@
+{
+  "generatedAt": "2026-05-14T19:27:51.646Z",
+  "mode": "unsigned-p2s-proof-bound-signing-plan",
+  "broadcastReady": false,
+  "signed": false,
+  "sourceProofArtifact": "test-suite/generated/proof-bound-anchor-spend-generated.json",
+  "sourceP2sReviewArtifact": "examples/p2s-proof-bound-spend-review.json",
+  "purpose": "Demonstrate what a P2S proof-bound transaction would look like before private-key signing.",
+  "p2s": {
+    "redeemBytecodeBytes": 545,
+    "redeemBytecodeSha256Hex": "18a9f424e71ffc989c57a727fa3b14221fbd23edc403dcbc48f800b8ad696d04",
+    "p2sLockingBytecodeBytes": 35
+  },
+  "unsignedTransactionFixture": {
+    "bytes": 2061,
+    "hexPath": "examples/unsigned-p2s-proof-bound-transaction.hex",
+    "broadcastReady": false,
+    "reasonNotBroadcastReady": "Uses dummy prevout, placeholder output, placeholder signature, and placeholder public key."
+  },
+  "signingRequirements": {
+    "requiredSigner": "owner/spender private key",
+    "privateKeyIncluded": false,
+    "signatureIncluded": false,
+    "signaturePlaceholderBytes": 65,
+    "publicKeyPlaceholderBytes": 33,
+    "sighashPreimageMode": "not modeled; a real implementation must compute the BCH signing serialization for the actual UTXO and covenant bytecode",
+    "stepsToMakeReal": [
+      "replace dummy prevout with a real UTXO locked by the P2S proof-bound covenant",
+      "replace placeholder public key with the signer public key expected by the redeem bytecode",
+      "compute the actual BCH signature preimage for input 0",
+      "sign externally with the private key",
+      "replace signature_placeholder with the real signature plus sighash byte",
+      "review fee/output policy before broadcast"
+    ]
+  },
+  "unlockingStack": [
+    {
+      "name": "signature_placeholder",
+      "role": "to-be-signed",
+      "bytes": 65,
+      "pushOpcode": "direct-push",
+      "sha256Hex": "2785cb7cf220ecaa821ad4b4671f2382de6f4eb86c5a7d208e898ef2f6311fad",
+      "signed": false,
+      "note": "Placeholder only. Replace with a real signature produced outside this public demo."
+    },
+    {
+      "name": "public_key_placeholder",
+      "role": "public-key-placeholder",
+      "bytes": 33,
+      "pushOpcode": "direct-push",
+      "sha256Hex": "1630fc51cdf640ade484e9a22091db2878f022de1be8be88ee840151f883f8be",
+      "signed": false,
+      "note": "Placeholder only. This is not a real spend key."
+    },
+    {
+      "name": "redeem_bytecode",
+      "role": "p2s-redeem-bytecode",
+      "bytes": 545,
+      "pushOpcode": "OP_PUSHDATA2",
+      "sha256Hex": "18a9f424e71ffc989c57a727fa3b14221fbd23edc403dcbc48f800b8ad696d04"
+    },
+    {
+      "name": "anchor_preimage",
+      "role": "public-anchor",
+      "bytes": 88,
+      "pushOpcode": "OP_PUSHDATA1",
+      "sha256Hex": "cec23b8971b1518d7bcc29589d7c7ad4dcd1329381895afe7dbd93fcabbe38d3"
+    },
+    {
+      "name": "statement_control",
+      "role": "proof-binding-statement",
+      "bytes": 32,
+      "pushOpcode": "direct-push",
+      "sha256Hex": "756cd8dff1b3628d466bfe695d9b121dc42c342eb789bfd1dab3cd2fedcf2eec"
+    },
+    {
+      "name": "proof_chunk_0",
+      "role": "proof-carrier",
+      "bytes": 406,
+      "pushOpcode": "OP_PUSHDATA2",
+      "sha256Hex": "978b0ca9d471e5d318748e4757754f1e4d39305ec743eb554f4edd6cf59a2fa2"
+    },
+    {
+      "name": "proof_chunk_1",
+      "role": "proof-carrier",
+      "bytes": 406,
+      "pushOpcode": "OP_PUSHDATA2",
+      "sha256Hex": "fc97d53514a5f2e4394f6f6600fd4aca30483e037d67a5febecd4bd2bde67ae6"
+    },
+    {
+      "name": "proof_chunk_2",
+      "role": "proof-carrier",
+      "bytes": 406,
+      "pushOpcode": "OP_PUSHDATA2",
+      "sha256Hex": "0b97da0e9f1b0b04e2a3d17c18876bcb51f550a93a2e661f427ccfdaa724f1c7"
+    }
+  ],
+  "sizing": {
+    "unsignedUnlockingBytecodeBytes": 1998,
+    "signaturePlaceholderBytes": 65,
+    "publicKeyPlaceholderBytes": 33,
+    "redeemBytecodeBytes": 545,
+    "anchorPreimageBytes": 88,
+    "statementControlBytes": 32,
+    "proofCarrierBytes": 1218,
+    "transactionBytesWithPlaceholders": 2061
+  },
+  "nonClaims": [
+    "This is not a signed transaction.",
+    "This is not broadcast-ready.",
+    "This does not include a private key.",
+    "This does not include a real signature.",
+    "This does not disclose the private prototype method.",
+    "This does not publish a live Chipnet transaction."
+  ]
+}

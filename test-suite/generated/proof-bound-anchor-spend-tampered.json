@@ -1,0 +1,118 @@
+{
+  "generatedAt": "2026-05-14T19:27:51.317Z",
+  "mode": "public-anchor-proof-binding-simulator",
+  "publishesActualMethod": false,
+  "publishesLiveChipnetTx": false,
+  "publicAnchors": {
+    "kind": "public-anchor-simulator-v1",
+    "note": "Dummy public anchors only. These are not live txids and not private prototype values.",
+    "prevoutTxidHex": "1111111111111111111111111111111111111111111111111111111111111111",
+    "prevoutIndex": 0,
+    "lockDigestHex": "2222222222222222222222222222222222222222222222222222222222222222",
+    "spendPurposeHex": "70726f6f662d626f756e642d64656d6f",
+    "anchorHeight": 123456
+  },
+  "derivedBindings": {
+    "anchorPreimageBytes": 88,
+    "anchorDigestHex": "7d4c906332123293a91afbc1658a53889a43016f4e8bea5718a1df7860f93838",
+    "statementControlHex": "b6f848c6d6e537f91217ba548c623466b2684ebf0f55465009b21b0f8f395387",
+    "proofDigestHex": "407ae1b78c73790298739c6dd6277ba0bfc61bbd0fb9d7ed89d0f8e13c970a0d"
+  },
+  "unlockingStack": [
+    {
+      "name": "anchor_preimage",
+      "bytes": 88,
+      "hex": "111111111111111111111111111111111111111111111111111111111111111100000000222222222222222222222222222222222222222222222222222222222222222270726f6f662d626f756e642d64656d6f40e20100",
+      "sha256Hex": "cec23b8971b1518d7bcc29589d7c7ad4dcd1329381895afe7dbd93fcabbe38d3"
+    },
+    {
+      "name": "statement_control",
+      "bytes": 32,
+      "hex": "b6f848c6d6e537f91217ba548c623466b2684ebf0f55465009b21b0f8f395387",
+      "sha256Hex": "756cd8dff1b3628d466bfe695d9b121dc42c342eb789bfd1dab3cd2fedcf2eec"
+    },
+    {
+      "name": "proof_chunk_0",
+      "bytes": 406,
+      "hex": "27bd718e26dbd40a01dd2ecd8e1bd1ab495a412df26ef7435c5bd35e82727f60471148dfa0fc29d9e4d7fa2a797b949d6df10bce1f62829829aa6aba6baae0263fc3a8855f0ec859802d357e4a09f0a38c5d3a3a930301cbeee66fa60e30dd67a065d82ece29b8879cca74876720778be4a6532a33ce25023fcb16f1840becc9dec00f367fb5ec63ce312ca9f2bc3c81a86d8cb05b8a5b77e3478e67b0c19b55889b22202856d0efb678d0d9995e3e7a1e621b04e4f6e1982407539f65b0524027066d95d58e420371d355b4fb813eb26d0d94f11938274d77675c0de981ef939c849df1c9351d0b20feddb6f47cf3557a6fa7a320123e370684ef69e536d626e24b28ee293b5b69348021e6fa770caec63d06d19283ada6b060ca72ac733a9c271251cadd57c584d2895b754e5bcff2ec765aa1e202f3a1bc9b67a4ca2a28046aba36e3a468e111cdc14ad99ef3f7ad3c00f08fcf14b279594ecd002986dd7edcab0db19f0945d055f41c95342f6de4a57beaa4d9e16484ec677ff435635fac74e1cb2129aa8a07f2e3757c03a95d819f86e6009cf9",
+      "sha256Hex": "978b0ca9d471e5d318748e4757754f1e4d39305ec743eb554f4edd6cf59a2fa2"
+    },
+    {
+      "name": "proof_chunk_1",
+      "bytes": 406,
+      "hex": "00cb5a0bea62f3365083e0220fe23cca883aa2d30ae1d2556fcd15079f6159d0c27541496eb4bd1691ece33bf2b12c0d258a786c7972c731d8e46cc4949f8ad2568dd5e088ce4756029a2685146d1bbc49641ebd8d5d73bbabc8b7baa045a821a35f9f3532d481fe14c987e4bac98c892a9730f941600438fc72fcce689b491b308e49457048b874f49ff47109cdeca33b1405a9332dec7c6ac5a694d4a03b9a9a6792a1ae3b2bb7630db2c6771e8967a14440bc2efa8ad6a466caeca1bdc47edc33ae77e5fcf56ec02576b3cd4feb3846af751b33466825be82f9532cf32da42b99e751e0289a4d71e9010c83d008e3186791c0d0f0b1701a9cacb0ea96e06263e6d6de3ee67f321c1e874f2197614fe507267f75ec6bbafae795ec5fafe78dca053992033077eaed2573a68150eceaeda6dd046db87faa54f83df88926cb601cd7f379cd0ba7a048c7a8247468fe15b27c3757529da4b237d449e55e4cd80e62af13212d003b5aa642f591e0e6252e51aecbf88b90d70921b5db0dcd7bb2d7120f17472d6b0fa4ae52b2631e62bc496b41e489c916",
+      "sha256Hex": "fc97d53514a5f2e4394f6f6600fd4aca30483e037d67a5febecd4bd2bde67ae6"
+    },
+    {
+      "name": "proof_chunk_2",
+      "bytes": 406,
+      "hex": "a0ee2e2772383ed05a83ae49bc9c2c4ea82a13d65c5c5d68c73a63e7f2b5baa0c104e3a70bf786787e72401f01d28244c9ae657d9b114da2469b8644f267ee40e94446589d0b32666f7b4086195860f4612bce4dddb574a2136b407dad3453c329be54bb3f2ad5c15cc68046f7905af905f84078b92417042b0bdbc5ba461a64994f405ef606b8b17205ee5c1d35513f638dbd63a151f2e8d338a8ad7fb5ca987e583a20850bc50a3535542d248b63aa17e902a7f9593274d34c257fcf3ba689c725753fc57fcaa13775fd882755c7d49c0bba98ae313a366bd3932ef8891c79f01fb840edc14f892759db08e407b125055495cb859755369d0bbbb7e2e7cefcf73c915a8e17b6dfa29e195821d825f87b42c82e8f6615d3c047edc66a05a6fcde7e6d9ee36d5d70f5066a5d53b80ce96ece6b78f324adb8aaf6f6ef8b25da2e8fffd804d100a290a82803285315847fa336fb1eb243e8e8229d26edf21181b4840436b21106e3b0037bc66608780db9ff03a1194ef3036503c71a139a283f38028bbc4c8d2e354d455109dd030a562858ba0395aca1",
+      "sha256Hex": "0b97da0e9f1b0b04e2a3d17c18876bcb51f550a93a2e661f427ccfdaa724f1c7"
+    }
+  ],
+  "covenantValidationModel": {
+    "name": "public-anchor-proof-bound-covenant-model",
+    "checks": [
+      {
+        "check": "anchor_preimage_size",
+        "expectedBytes": 88,
+        "observedBytes": 88,
+        "passes": true
+      },
+      {
+        "check": "anchor_digest",
+        "rule": "SHA256(\"proof-bound-anchor-v1\" || anchor_preimage)",
+        "expectedHex": "7d4c906332123293a91afbc1658a53889a43016f4e8bea5718a1df7860f93838",
+        "observedHex": "7d4c906332123293a91afbc1658a53889a43016f4e8bea5718a1df7860f93838",
+        "passes": true
+      },
+      {
+        "check": "statement_control_binding",
+        "rule": "statement_control == SHA256(\"proof-bound-statement-v1\" || anchor_digest)",
+        "expectedHex": "b6f848c6d6e537f91217ba548c623466b2684ebf0f55465009b21b0f8f395387",
+        "observedHex": "b6f848c6d6e537f91217ba548c623466b2684ebf0f55465009b21b0f8f395387",
+        "passes": true
+      },
+      {
+        "check": "proof_chunk_sizes",
+        "rule": "each proof chunk must be 406 bytes",
+        "expected": [
+          406,
+          406,
+          406
+        ],
+        "observed": [
+          406,
+          406,
+          406
+        ],
+        "passes": true
+      },
+      {
+        "check": "proof_digest_binding",
+        "rule": "proof_digest == SHA256(\"proof-bound-proof-digest-v1\" || statement_control || proof_carrier)",
+        "expectedHex": "407ae1b78c73790298739c6dd6277ba0bfc61bbd0fb9d7ed89d0f8e13c970a0d",
+        "observedHex": "407ae1b78c73790298739c6dd6277ba0bfc61bbd0fb9d7ed89d0f8e13c970a0d",
+        "passes": true
+      }
+    ]
+  },
+  "spendTemplateSizing": {
+    "anchorPreimageBytes": 88,
+    "statementControlBytes": 32,
+    "proofChunkCount": 3,
+    "proofChunkBytes": 406,
+    "proofCarrierBytes": 1218,
+    "unlockingPushPayloadBytes": 1338
+  },
+  "nonClaims": [
+    "This is a public proof-binding simulator only.",
+    "This is not the private prototype prover.",
+    "This is not a final ZKP proof.",
+    "This is not a PQ-STARK proof-size measurement.",
+    "This is not production privacy.",
+    "This does not publish a live Chipnet transaction.",
+    "This does not publish signed transaction hex.",
+    "This does not disclose the private method."
+  ]
+}

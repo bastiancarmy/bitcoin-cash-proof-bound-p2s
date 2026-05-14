@@ -20,3 +20,18 @@ artifacts/private/
 
 # Local calibration against private evidence. Do not publish.
 examples/private-calibration/
+
+# Yarn local artifacts.
+.yarn/
+.pnp.cjs
+.pnp.loader.mjs
+
+# Yarn local artifacts.
+
+# Local direnv files.
+.envrc
+
+# Local calibration against private evidence.
+
+# Local AI/code packing outputs.
+repomix-output*.md

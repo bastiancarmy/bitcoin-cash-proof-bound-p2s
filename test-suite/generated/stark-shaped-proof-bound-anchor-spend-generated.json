@@ -1,0 +1,189 @@
+{
+  "generatedAt": "2026-05-14T19:27:51.745Z",
+  "mode": "stark-shaped-public-anchor-proof-binding-simulator",
+  "publishesActualMethod": false,
+  "publishesLiveChipnetTx": false,
+  "implementsRealStark": false,
+  "publicAnchors": {
+    "kind": "public-anchor-simulator-v1",
+    "note": "Dummy public anchors only. These are not live txids and not private prototype values.",
+    "prevoutTxidHex": "1111111111111111111111111111111111111111111111111111111111111111",
+    "prevoutIndex": 0,
+    "lockDigestHex": "2222222222222222222222222222222222222222222222222222222222222222",
+    "spendPurposeHex": "70726f6f662d626f756e642d64656d6f",
+    "anchorHeight": 123456
+  },
+  "derivedBindings": {
+    "anchorPreimageBytes": 88,
+    "anchorDigestHex": "7d4c906332123293a91afbc1658a53889a43016f4e8bea5718a1df7860f93838",
+    "statementControlHex": "311065df59182ddc76fd7e3e6f53ba881277a70780c6498dfa32bd1238fc9c30",
+    "proofDigestHex": "9fa5d68d15a1ab099258f150a1e4192c1fc2670128636b15d745174167a86efe"
+  },
+  "starkShapedTranscript": {
+    "kind": "stark-shaped-toy-proof-v1",
+    "warning": "Toy transcript only. Not a real STARK proof, not FRI, not zero-knowledge, and not soundness-analyzed.",
+    "statementControlHex": "311065df59182ddc76fd7e3e6f53ba881277a70780c6498dfa32bd1238fc9c30",
+    "anchorDigestHex": "7d4c906332123293a91afbc1658a53889a43016f4e8bea5718a1df7860f93838",
+    "traceCommitmentHex": "f85eb5d38839ef0595d8428b85d28a6fcfe92303f18ed3aafa520957c4ddd1ad",
+    "compositionCommitmentHex": "59728105725414eb89ccfb917eb6a24b909ecadfaeae585e3fbb523f5a3e9b90",
+    "friRootHex": "4c931888e3705f44cab3e5707de64f6d25f32a10ed199a6c985380f4efcc1d1e",
+    "transcriptChallengeHex": "a0dcb033ded04b62129c2d26b4abc1018d9ef210b9c328d4006d3b7a552a17f2",
+    "queryOpenings": [
+      {
+        "index": 0,
+        "queryIndex": 3,
+        "openingHex": "c0d690045670ae5b5a9efb59f13d970cf3b2b635d0ad8999dff30bd3b37c1d36"
+      },
+      {
+        "index": 1,
+        "queryIndex": 3,
+        "openingHex": "cc60bdc198ac15bf36c88c0e4ed8a2256d626953f75a52edaa8629c23fb66eac"
+      },
+      {
+        "index": 2,
+        "queryIndex": 7,
+        "openingHex": "032e1af35da4168622615bc5b096d11afbaa1886fba4b90b214b1c37b3695041"
+      },
+      {
+        "index": 3,
+        "queryIndex": 5,
+        "openingHex": "9646be8fe23fea87d4e5b9ea1b158357acc37d7a12aa8ac2d77d49e59a56c641"
+      },
+      {
+        "index": 4,
+        "queryIndex": 3,
+        "openingHex": "08deca173e753f49664bbb2a1d4ffa7d5996440b9ca5d077869a4f1789c0a175"
+      },
+      {
+        "index": 5,
+        "queryIndex": 3,
+        "openingHex": "487ee36b638ebc27dc008d752ad20fac38cc7fa04ca39602afb6fcf7e417e977"
+      }
+    ]
+  },
+  "unlockingStack": [
+    {
+      "name": "anchor_preimage",
+      "bytes": 88,
+      "hex": "111111111111111111111111111111111111111111111111111111111111111100000000222222222222222222222222222222222222222222222222222222222222222270726f6f662d626f756e642d64656d6f40e20100",
+      "sha256Hex": "cec23b8971b1518d7bcc29589d7c7ad4dcd1329381895afe7dbd93fcabbe38d3"
+    },
+    {
+      "name": "statement_control",
+      "bytes": 32,
+      "hex": "311065df59182ddc76fd7e3e6f53ba881277a70780c6498dfa32bd1238fc9c30",
+      "sha256Hex": "90ead7f218c03a5cadc57dfc049423a44f4223c1bb20ddc88822eb4f3f89045c"
+    },
+    {
+      "name": "proof_chunk_0",
+      "bytes": 406,
+      "hex": "d4b5f9a7b3a83246c61ecb9a6d2f8f2399a6fc5386f32543da365e1b22a026dc5791da8a673a14d0de7df00144154a80c7f6702633616d749b7df7a5000a1d32c448108b0c981bcf843a5dde35e4083bc47847292d6e37ac4a808f57a7b00023e357f78cf20dea84ef12737fa01a3177612d6fedd2f055cbe66b16ef0548471c503e24f06b4a42bd568a8a8abe0a4ee9751756d042dabaccb944dfc8231b887d3f8a9e0a9d3231dbd661d76df85a61b20d41a075513c9fdd2e5db114f8ac455f3f36b9e5c5b2fc1e0ea9599f67aaade4322911866c8d7a459ad504073235d4e5e7556655d5b2b8ecce8369bbb2d747731fe39ce5ab75f1d84e3f69f32afe6215987158d36017f467a8d6e2912b30f53747a36c4afa638334174a84f96bea58aacd8ff224f87b9db4414094585ac6ff1d62a6cdce5f4fadb6bf78b5576473610f4d73c089119a99e5e87c24b3850037d2c706b32a8e5880489ebe1b1c6aa35e61fd4d93c4db88d5eab0d62ecc13333a26e71a3fbca3770cff9dce67bedc3a7b8e614c20bb212321af2923b59009b388dc8a3fb084aa4e",
+      "sha256Hex": "6f9cf4510ad3ccde87efb62385220563de3624574753236054a282d4207291a0"
+    },
+    {
+      "name": "proof_chunk_1",
+      "bytes": 406,
+      "hex": "a32963f09f99b564b084a89bed1046a557ec383165648e339a1fcfcf26d2e3b5ed192a548d7273eff969f8adea5d2a123add4fbeb917ebe0d154593ea378ba17fe318c3e0d34bcff08cf36ca984ff5ef9d935b01eff212329756a2de6deb070439d07ad6580bd77837990674474f1abf50e2028e7a24c4c8eb2df31e360fbf4bb3f5a8b224642820962dc53d5921afed37745c6aa8e9abf53d698ea1b0dba7c954538ed4dd01520c1c2d047e63684e6e5a3f6fd921f1863867f5422bf18a6bf18728d685b593649b81186395ade9c5801bb0458e0afc0538ad67a2f292d2862fad968de5be3b55a0919e911fce208d0cb36daa860714a6d65b52104a5900c60e6fe6b3ab0ca42ae62c74d4d73d4c3bd750a104df27660a6bab2c79ec52826c0599e5e9c14c415def6efe0670d7d1fa9ad087b42aafb531ea3f723c5904ddc40e48f6ba7cedbde08135f85dd2293b75774f231df2e9c6ec1184d7940eeb4c8829cb976dca18954e301108af0dfa5786f7abd2f311a149d9cde5898f99ba61c44abd8e8fbba999a8fa00426627607e61c9efd4af03d0a1",
+      "sha256Hex": "83749fcdf0d219ae2f838af0d87575df63e6a67641267e0a9adf18ba70c22102"
+    },
+    {
+      "name": "proof_chunk_2",
+      "bytes": 406,
+      "hex": "a165c197e447979667f9e0608c584f70abc0c84885739eaa1858d056dec45554844007ad2bb6933c19e5a954d6fd33bd06335b395f767d8c2d99ea8b17d7ee52cf572e01aae04d52c325d3cb47e3e9c1b7d589454d6aca44d181b2f64eaf3713a5c3af2fa5378e21ec842121bfd9c156f9d9230506829efb4e2c948c6f52d9bba8743cdfa35c98d0ef7a1e0b8a08d4524eca4f1c25734c64ef880ece383effe50df630a3b5f8f661c29b1783c7136beab784ca9002e0ef3c803c8a168fb8566b54c12ef41d2ec601d981f3a0e854e63b9caa5fe5bd0700b26a0f598a28fba93fcc09e002f94fba36edf8bce4223e812993c1e981c3f2b1243807ea5aff630c12551ec64ada51117bbefa9b99d23bead76199d8ebaf871e32c57f0dc8eaf53141fbf5f778c7e1a0b319334e3b8e5cbb8a5f7714149a5e01b7d4e2b93a1597f3534e5bd0b04cc889a7143132de44d612edbf86b5ff33ce9fc6efe9a93593bf4bbcabe568f808c6d2c137b0dd0d8465a7f139e6683e26ee1b8b6750190949b02f398adb49dab5f95a3250b99d5daaba675ee88caf5c9142",
+      "sha256Hex": "aeca09ea537b8595ed3e6c7080e22b5959c4a8ee0203d98bafb208ecdb023d96"
+    }
+  ],
+  "covenantValidationModel": {
+    "name": "stark-shaped-public-anchor-proof-bound-covenant-model",
+    "checks": [
+      {
+        "check": "anchor_preimage_size",
+        "expectedBytes": 88,
+        "observedBytes": 88,
+        "passes": true
+      },
+      {
+        "check": "statement_control_anchor_binding",
+        "rule": "statement_control == SHA256(\"proof-bound-stark-shaped-statement-v1\" || SHA256(\"proof-bound-anchor-v1\" || anchor_preimage))",
+        "expectedHex": "311065df59182ddc76fd7e3e6f53ba881277a70780c6498dfa32bd1238fc9c30",
+        "observedHex": "311065df59182ddc76fd7e3e6f53ba881277a70780c6498dfa32bd1238fc9c30",
+        "passes": true
+      },
+      {
+        "check": "trace_commitment_present",
+        "expectedBytes": 32,
+        "observedBytes": 32,
+        "passes": true
+      },
+      {
+        "check": "composition_commitment_present",
+        "expectedBytes": 32,
+        "observedBytes": 32,
+        "passes": true
+      },
+      {
+        "check": "fri_root_present",
+        "expectedBytes": 32,
+        "observedBytes": 32,
+        "passes": true
+      },
+      {
+        "check": "transcript_challenge_present",
+        "expectedBytes": 32,
+        "observedBytes": 32,
+        "passes": true
+      },
+      {
+        "check": "proof_chunk_sizes",
+        "rule": "each proof chunk must be 406 bytes",
+        "expected": [
+          406,
+          406,
+          406
+        ],
+        "observed": [
+          406,
+          406,
+          406
+        ],
+        "passes": true
+      },
+      {
+        "check": "stark_shaped_proof_digest_binding",
+        "rule": "proof_digest == SHA256(domain || statement_control || trace_commitment || composition_commitment || fri_root || transcript_challenge || proof_carrier)",
+        "expectedHex": "9fa5d68d15a1ab099258f150a1e4192c1fc2670128636b15d745174167a86efe",
+        "observedHex": "9fa5d68d15a1ab099258f150a1e4192c1fc2670128636b15d745174167a86efe",
+        "passes": true
+      }
+    ]
+  },
+  "spendTemplateSizing": {
+    "anchorPreimageBytes": 88,
+    "statementControlBytes": 32,
+    "proofChunkCount": 3,
+    "proofChunkBytes": 406,
+    "proofCarrierBytes": 1218,
+    "unlockingPushPayloadBytes": 1338
+  },
+  "proofSystemBoundary": {
+    "familyShape": "STARK-like transcript shape",
+    "realAir": false,
+    "realTraceConstraints": false,
+    "realPolynomialCommitments": false,
+    "realFri": false,
+    "realFiatShamirSecurityAnalysis": false,
+    "realZeroKnowledge": false,
+    "realSoundnessClaim": false,
+    "note": "This is a STARK-shaped toy proof carrier. It demonstrates where STARK-family commitments, transcript challenges, query openings, and carrier bytes would be bound to public anchors."
+  },
+  "nonClaims": [
+    "This is a STARK-shaped toy proof only.",
+    "This is not a real STARK proof.",
+    "This is not a final ZKP proof.",
+    "This is not a PQ-STARK proof-size measurement.",
+    "This is not production privacy.",
+    "This does not publish a live Chipnet transaction.",
+    "This does not publish signed transaction hex.",
+    "This does not disclose the private method."
+  ]
+}
