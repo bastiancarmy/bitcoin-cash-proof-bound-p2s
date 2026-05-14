@@ -1,0 +1,63 @@
+{
+  "generatedAt": "2026-05-14T17:12:51.425Z",
+  "mode": "public-toy-prover-demo",
+  "publishesActualMethod": false,
+  "publishesLiveChipnetTx": false,
+  "statementControlBytes": 32,
+  "proofChunkCount": 3,
+  "proofChunkBytes": 406,
+  "proofCarrierBytes": 1218,
+  "unlockingPushPayloadBytes": 1250,
+  "toyWitness": {
+    "kind": "public-toy-witness-v1",
+    "note": "This is a public deterministic toy witness. It is not the private prototype witness and not a real ZKP witness.",
+    "publicInputs": {
+      "covenantId": "proof-bound-spend-template-v1",
+      "spendPurpose": "size-demonstration",
+      "proofSystemLabel": "toy-proof-carrier",
+      "carrierShape": "32 + 3x406"
+    }
+  },
+  "unlockingStackShape": [
+    {
+      "name": "statement_control",
+      "bytes": 32,
+      "sha256Hex": "214f24a58c1c28c2512569b96c94bbb370de7075b5f834b7fe5bd24acc50cfe9",
+      "hex": "168616c9895a5371fed054fea90ce6ba8a951df5147bcb2d7bd5d81ceed9df62"
+    },
+    {
+      "name": "proof_chunk_0",
+      "bytes": 406,
+      "sha256Hex": "94f4a90a31d346d14974b18a2d142860bdfb1b70857e235ec61520ed186c18d6",
+      "hex": "f744e5c1527dbc8deddaac11d54a0b9d609cbf9f32cd378bb67c58b922d0096635cc81051c0533532adfe20e39b51c0e1368a1fdc57f44aabeed26f78fd70f915131f039cdeb75993ce715a9b61a2e1ea315c8d8426758c60aa855fca0b206101d4adf0ed377137d3ca3b7c67ebad2e99160e751e690060297411a174ab175a8d9b472551d483f709d567185d3d2f78a4a7e40444b4708697bba02aa56c8c4a7825c5de131114b55b989aacbcbfdccd31637c4ffe8965fe6d3abde528dd23cdfc2f6719a4df364cb650482cdeb2ac3e15ae898ef7bb3b76de8e097296b72b58fbd4844b790d1132515779d24817a871b4f5dc80287d1647706a9d4b27b70d211ae3a84b06ae297ab2b385ab41e76dfc68942605602d16e187d472014222956d81905c3e8a9db802c9d198dad8e59b79a6216a8db06a28c572d99b0208327b3bfabfd14aea3d57e7adda324bfd517ffef7e9e1ae11a3ebcbccb0c584c7bd6a7f608cf4d7426f512237e622dba1a5cb3982a5d1b90e8535ba1ebdee1100257cac443d1617f9f996f6db67a0ed88665d93df0fb72397bda"
+    },
+    {
+      "name": "proof_chunk_1",
+      "bytes": 406,
+      "sha256Hex": "e20f822a69666e9e0558be0604c33d8be561069a2a9a8007753e865d6eeeb10a",
+      "hex": "dfa4e52bd70353a15df30f4dbf60455d97e33428436e58f1b193166edcf5bdbf7c93d8026a67140ff07f12a5267ff461d2c22494a65200c6da6c1cbace77bca9f7c5c6f0ec10bcd272c69410999d52701467f2bf2d85e8be94c4be16a2c37dbddc982a0045178a8b286e0540b753255e1161914c46c4a487e316b17f29639f4f172a98832b9ef6bbd4f3de4c287fe2e2c92a7cac4f095ba09488f566b387a5bbe6c9ac7fd977de3bb64e0445ca906e7cc1a2226f6a0c628fc5fb4188a5209e37e9525a5046ee84e93677b780c6bacb4e5d6e488b2d13073a3db7e0e126a593774bd399f5a1e55609debf1f770e19fbf5d3dc24ef6cc3e15786130068a21b47b00c76c5612bfb53c5b8ead581ca92e35009c9fe13016a8072c9ac2a512c4a7439d605bd4b4616f290d5f6fb03171f7249d9fcd337eab918ee2303d929b26cb0fc2a977a502b184b5085a4be14764c674e36ab7152ae4d9cc7df14688c0e8dc4460696bf432556a22ac46195d62d7c35f3c5884d3920eb5ffe9b3fcac5ee58401dcb793ab6fa718918c46e537b8b9379fbe1fe1361595d"
+    },
+    {
+      "name": "proof_chunk_2",
+      "bytes": 406,
+      "sha256Hex": "234b89285387439a7de65af304f2b5aa1ba43d207f76f2e7515df0c6a21ed7e0",
+      "hex": "2fc27be20a973f658ed9fa42d09329fafbfbf62e1ec7df849d601f4ac72fb1943466a64af88fc8251400b6a68a1376aafd3e8c30a6423c27b5a806a23fb659bac09372a7f873edf2b6033976eb0f191a2b3487fa309c8a7bc6b87c70ac63989bc13cd77a90d9a854c79fa245359dfd0b6ea490b3c8a43c2eb64806e8c986d2a8a4bfcc3b818ac8adfc01c21eb8b4ac2677d5783815c112023d08aef258331d093d6b17a89256403bb6114b135b51985aa2cc6d788e373aef7b3f54a90819d2bc5a51f22510464e3c96c74d7260a07c72f7b3e9e09050ff939dbdc26b12989cd035ebd9d46c32e52a4e76b6031a7c17f67fc5e472e9ba869fd9d13e1726257960811d5b4e36ca6d087ddaf81ca700f1e69238e258a4c9394434f2123c70844556565b0a3e3207d9a3fea7484737b7a8a6434c937cd8bcac7a991b186a5fcf9268fcdd00b8259a6796971e650e8801df30204d25f658ddb8a441d6880e612120eb8d5d01ce8ac4392b43f8e7b6b63e54216f7379d6a309d6e920514b69c4839196cd50719a62d2f9143c1780f7f65502b6d958dfb0af72"
+    }
+  ],
+  "txTemplateShape": {
+    "versionBytes": 4,
+    "inputCount": 1,
+    "outputCount": 1,
+    "inputUnlockingPayloadBytes": 1250,
+    "note": "Template shape only. This is not a signed transaction and not a live Chipnet transaction."
+  },
+  "nonClaims": [
+    "This is a toy deterministic prover for public sizing only.",
+    "This is not the private prototype prover.",
+    "This is not a final ZKP proof.",
+    "This is not a PQ-STARK proof-size measurement.",
+    "This does not publish a live Chipnet transaction.",
+    "This does not publish signed transaction hex.",
+    "This does not disclose the private method."
+  ]
+}

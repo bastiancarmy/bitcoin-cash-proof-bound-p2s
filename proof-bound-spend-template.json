@@ -1,0 +1,54 @@
+{
+  "$schema": "https://libauth.org/schemas/wallet-template-v0.schema.json",
+  "name": "Proof-Bound Public Anchor Spend Template",
+  "description": "A public skeleton demonstrating how a proof carrier may bind to public chain anchors. This template is a sizing and validation model only; it does not disclose the private prototype method.",
+  "supported": ["BCH_2026_05", "BCH_SPEC"],
+  "entities": {
+    "spender": {
+      "name": "Spender",
+      "description": "Provides public anchor data, a statement/control value, and proof-carrier chunks.",
+      "scripts": ["proof_bound_public_anchor_lock"],
+      "variables": {
+        "anchor_preimage": {
+          "name": "Anchor Preimage",
+          "description": "Public anchor preimage: prevout txid, prevout index, lock digest, spend purpose, and anchor height.",
+          "type": "AddressData"
+        },
+        "statement_control": {
+          "name": "Statement Control",
+          "description": "32-byte statement/control value derived from the public anchor digest.",
+          "type": "AddressData"
+        },
+        "proof_chunk_0": {
+          "name": "Proof Chunk 0",
+          "description": "First 406-byte proof carrier chunk.",
+          "type": "AddressData"
+        },
+        "proof_chunk_1": {
+          "name": "Proof Chunk 1",
+          "description": "Second 406-byte proof carrier chunk.",
+          "type": "AddressData"
+        },
+        "proof_chunk_2": {
+          "name": "Proof Chunk 2",
+          "description": "Third 406-byte proof carrier chunk.",
+          "type": "AddressData"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "proof_bound_public_anchor_lock": {
+      "name": "Proof-Bound Public Anchor Lock",
+      "lockingType": "standard",
+      "script": "/**\n * Public skeleton only.\n *\n * Unlocking stack shape:\n * - anchor_preimage: 88 bytes\n * - statement_control: 32 bytes\n * - proof_chunk_0: 406 bytes\n * - proof_chunk_1: 406 bytes\n * - proof_chunk_2: 406 bytes\n *\n * Binding model:\n * - anchor_digest = SHA256(domain || anchor_preimage)\n * - statement_control = SHA256(domain || anchor_digest)\n * - proof_digest = SHA256(domain || statement_control || proof_carrier)\n *\n * This public skeleton demonstrates binding and sizing only. The real proof\n * verifier method is intentionally not included.\n */\n<anchor_preimage> OP_SIZE <88> OP_EQUALVERIFY\nOP_SHA256\n<statement_control> OP_SIZE <32> OP_EQUALVERIFY\n<proof_chunk_0> OP_SIZE <406> OP_EQUALVERIFY\n<proof_chunk_1> OP_SIZE <406> OP_EQUALVERIFY\n<proof_chunk_2> OP_SIZE <406> OP_EQUALVERIFY\n<1>",
+      "unlocks": {}
+    }
+  },
+  "scenarios": {
+    "public_anchor_proof_binding": {
+      "name": "Public Anchor Proof Binding",
+      "description": "Demonstrates how a proof carrier can bind to public chain anchors through a statement/control digest."
+    }
+  }
+}

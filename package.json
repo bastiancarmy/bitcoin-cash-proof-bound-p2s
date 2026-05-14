@@ -1,0 +1,17 @@
+{
+  "name": "proof-bound-public-anchor-demo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "yarn@4.12.0",
+  "description": "Public proof-bound BCH spend simulator with toy prover and public anchor binding.",
+  "scripts": {
+    "demo:prove": "node test-suite/generate-proof-bound-spend.mjs test-suite/generated",
+    "demo:anchor": "node test-suite/generate-proof-bound-anchor-spend.mjs test-suite/generated",
+    "demo:sizing": "node test-suite/proof-bound-sizing.mjs examples/proof-bound-spend-sizing.json",
+    "test": "node test-suite/generate-proof-bound-spend.mjs test-suite/generated && node test-suite/generate-proof-bound-anchor-spend.mjs test-suite/generated && node test-suite/generate-sample-proof-bound-tx.mjs test-suite/generated/proof-bound-anchor-spend-generated.json && node test-suite/proof-bound-sizing.mjs examples/proof-bound-spend-sizing.json",
+    "build": "node --check test-suite/generate-proof-bound-spend.mjs && node --check test-suite/generate-proof-bound-anchor-spend.mjs && node --check test-suite/proof-bound-sizing.mjs",
+    "demo:tx": "node test-suite/generate-proof-bound-anchor-spend.mjs test-suite/generated && node test-suite/generate-sample-proof-bound-tx.mjs test-suite/generated/proof-bound-anchor-spend-generated.json",
+    "demo:calibrate-private": "node tools/calibrate-from-private-evidence.mjs \"$PRIVATE_CONFIDENTIAL_REPO\" examples/private-calibration/proof-bound-chipnet-sizing-simulation.json"
+  }
+}

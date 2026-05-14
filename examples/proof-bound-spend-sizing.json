@@ -1,0 +1,30 @@
+{
+  "generatedAt": "2026-05-14T17:12:51.573Z",
+  "mode": "public-sizing-demo",
+  "publishesLiveChipnetTx": false,
+  "publishesActualMethod": false,
+  "template": "proof-bound-spend-template.json",
+  "proofBoundSpend": {
+    "statementControlBytes": 32,
+    "proofChunkCount": 3,
+    "proofChunkBytes": 406,
+    "proofCarrierBytes": 1218,
+    "unlockingPushPayloadBytes": 1250
+  },
+  "comparison": {
+    "claimedMinimumBytes": 40000,
+    "demonstratedPublicCarrierBytes": 1250,
+    "ratioVs40000": 0.03125,
+    "note": "This compares the public carrier footprint only, not a full transaction and not a final ZKP/PQ-STARK proof system."
+  },
+  "nonClaims": [
+    "This is public size accounting only.",
+    "This is not the full private prototype method.",
+    "This is not a final ZKP proof.",
+    "This is not a PQ-STARK proof-size measurement.",
+    "This is not production privacy.",
+    "This does not publish a live Chipnet transaction.",
+    "This does not publish signed transaction hex.",
+    "This does not implement BCH Cloak APNT."
+  ]
+}

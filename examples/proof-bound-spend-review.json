@@ -1,0 +1,48 @@
+{
+  "name": "Proof-Bound Spend Review",
+  "generatedFrom": "test-suite/generated/proof-bound-spend-generated.json",
+  "publicShape": {
+    "statementControlPushBytes": 32,
+    "proofChunks": "3 x 406",
+    "proofCarrierBytes": 1218,
+    "unlockingPushPayloadBytes": 1250
+  },
+  "includedInSpendInput": [
+    {
+      "name": "statement_control",
+      "bytes": 32,
+      "sha256Hex": "214f24a58c1c28c2512569b96c94bbb370de7075b5f834b7fe5bd24acc50cfe9"
+    },
+    {
+      "name": "proof_chunk_0",
+      "bytes": 406,
+      "sha256Hex": "94f4a90a31d346d14974b18a2d142860bdfb1b70857e235ec61520ed186c18d6"
+    },
+    {
+      "name": "proof_chunk_1",
+      "bytes": 406,
+      "sha256Hex": "e20f822a69666e9e0558be0604c33d8be561069a2a9a8007753e865d6eeeb10a"
+    },
+    {
+      "name": "proof_chunk_2",
+      "bytes": 406,
+      "sha256Hex": "234b89285387439a7de65af304f2b5aa1ba43d207f76f2e7515df0c6a21ed7e0"
+    }
+  ],
+  "scope": {
+    "included": [
+      "toy prover generation",
+      "statement/control derivation",
+      "proof-carrier chunking",
+      "spend-input carrier sizing"
+    ],
+    "excluded": [
+      "actual private prototype prover",
+      "private method",
+      "live Chipnet txids",
+      "signed transaction hex",
+      "wallet state",
+      "production privacy claims"
+    ]
+  }
+}

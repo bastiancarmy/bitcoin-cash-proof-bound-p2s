@@ -1,0 +1,73 @@
+{
+  "name": "Proof-Bound Public Anchor Review",
+  "generatedFrom": "test-suite/generated/proof-bound-anchor-spend-generated.json",
+  "publicAnchorModel": {
+    "kind": "public-anchor-simulator-v1",
+    "note": "Dummy public anchors only. These are not live txids and not private prototype values.",
+    "prevoutTxidHex": "1111111111111111111111111111111111111111111111111111111111111111",
+    "prevoutIndex": 0,
+    "lockDigestHex": "2222222222222222222222222222222222222222222222222222222222222222",
+    "spendPurposeHex": "70726f6f662d626f756e642d64656d6f",
+    "anchorHeight": 123456
+  },
+  "bindingChain": [
+    "anchor_preimage = prevoutTxid || prevoutIndex || lockDigest || spendPurpose || anchorHeight",
+    "anchor_digest = SHA256(\"proof-bound-anchor-v1\" || anchor_preimage)",
+    "statement_control = SHA256(\"proof-bound-statement-v1\" || anchor_digest)",
+    "proof_carrier = toy_prover(statement_control)",
+    "proof_digest = SHA256(\"proof-bound-proof-digest-v1\" || statement_control || proof_carrier)"
+  ],
+  "covenantChecks": [
+    {
+      "check": "anchor_preimage_size",
+      "passes": true
+    },
+    {
+      "check": "anchor_digest",
+      "rule": "SHA256(\"proof-bound-anchor-v1\" || anchor_preimage)",
+      "passes": true
+    },
+    {
+      "check": "statement_control_binding",
+      "rule": "statement_control == SHA256(\"proof-bound-statement-v1\" || anchor_digest)",
+      "passes": true
+    },
+    {
+      "check": "proof_chunk_sizes",
+      "rule": "each proof chunk must be 406 bytes",
+      "passes": true
+    },
+    {
+      "check": "proof_digest_binding",
+      "rule": "proof_digest == SHA256(\"proof-bound-proof-digest-v1\" || statement_control || proof_carrier)",
+      "passes": true
+    }
+  ],
+  "sizing": {
+    "anchorPreimageBytes": 88,
+    "statementControlBytes": 32,
+    "proofChunkCount": 3,
+    "proofChunkBytes": 406,
+    "proofCarrierBytes": 1218,
+    "unlockingPushPayloadBytes": 1338
+  },
+  "scope": {
+    "included": [
+      "public anchor simulator",
+      "statement/control binding",
+      "toy proof carrier generation",
+      "proof chunking",
+      "covenant validation model",
+      "spend-input sizing"
+    ],
+    "excluded": [
+      "actual private prototype source code",
+      "actual private prover",
+      "live Chipnet txids",
+      "signed transaction hex",
+      "wallet state",
+      "confidential spend implementation",
+      "production privacy claims"
+    ]
+  }
+}

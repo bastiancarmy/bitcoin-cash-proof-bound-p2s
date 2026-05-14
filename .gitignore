@@ -1,0 +1,22 @@
+node_modules/
+dist/
+coverage/
+.cache/
+.turbo/
+.DS_Store
+
+.env
+.env.*
+*.log
+
+# Never publish private prototype outputs.
+*.signed-tx.hex
+*live*
+*chipnet*
+wallet-state/
+state/
+profiles/
+artifacts/private/
+
+# Local calibration against private evidence. Do not publish.
+examples/private-calibration/
